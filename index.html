@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calculator Pro</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="calculator">
+
+        <div class="top">
+
+            <h1>Calculator Pro</h1>
+
+            <button class="themeBtn" onclick="toggleTheme()">
+                🌙
+            </button>
+
+        </div>
+
+        <div class="display">
+
+            <div id="historyScreen" class="historyScreen"></div>
+
+            <input
+                type="text"
+                id="screen"
+                readonly
+                value="0">
+
+        </div>
+
+        <div class="buttons">
+
+            <button class="gray" onclick="clearAll()">AC</button>
+
+            <button class="gray" onclick="backspace()">⌫</button>
+
+            <button class="gray" onclick="append('%')">%</button>
+
+            <button class="orange" onclick="append('/')">÷</button>
+
+
+            <button onclick="append('7')">7</button>
+
+            <button onclick="append('8')">8</button>
+
+            <button onclick="append('9')">9</button>
+
+            <button class="orange" onclick="append('*')">×</button>
+
+
+            <button onclick="append('4')">4</button>
+
+            <button onclick="append('5')">5</button>
+
+            <button onclick="append('6')">6</button>
+
+            <button class="orange" onclick="append('-')">−</button>
+
+
+            <button onclick="append('1')">1</button>
+
+            <button onclick="append('2')">2</button>
+
+            <button onclick="append('3')">3</button>
+
+            <button class="orange" onclick="append('+')">+</button>
+
+
+            <button onclick="sqrt()">√</button>
+
+            <button onclick="append('0')">0</button>
+
+            <button onclick="append('.')">.</button>
+
+            <button class="green" onclick="calculate()">=</button>
+
+        </div>
+
+        <div class="scientific">
+
+            <button onclick="square()">x²</button>
+
+            <button onclick="power()">xʸ</button>
+
+            <button onclick="inverse()">1/x</button>
+
+            <button onclick="pi()">π</button>
+
+            <button onclick="sinValue()">sin</button>
+
+            <button onclick="cosValue()">cos</button>
+
+            <button onclick="tanValue()">tan</button>
+
+            <button onclick="logValue()">log</button>
+
+            <button onclick="append('(')">(</button>
+
+            <button onclick="append(')')">)</button>
+
+            <button onclick="plusMinus()">±</button>
+
+            <button onclick="lastAnswer()">ANS</button>
+
+        </div>
+
+        <div class="extras">
+
+            <button onclick="copyResult()">
+                📋 Copy
+            </button>
+
+            <button onclick="shareResult()">
+                📤 Share
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="historyBox">
+
+        <div class="historyHeader">
+
+            <h2>History</h2>
+
+            <button onclick="clearHistory()">
+                Clear
+            </button>
+
+        </div>
+
+        <ul id="historyList"></ul>
+
+    </div>
+
+</div>
+
+<div id="toast" class="toast">
+    Copied Successfully
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
